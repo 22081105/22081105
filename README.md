@@ -1,6 +1,8 @@
 # Hi, I’m Manu
 
-I work on natural language processing and reinforcement learning at Western Sydney University, where [Associate Professor Yi Guo](https://researchers.westernsydney.edu.au/en/persons/yi-guo/) supervises my master’s research. I’m interested in how language models develop new capabilities, how they use information during reasoning and what helps them generalise to unfamiliar tasks.
+I work on natural language processing and reinforcement learning. I’m interested in how language models develop new capabilities, how they use information during reasoning and what helps them generalise to unfamiliar tasks.
+
+I was a research assistant in generative AI at Western Sydney University, where [Associate Professor Yi Guo](https://researchers.westernsydney.edu.au/en/persons/yi-guo/) supervised my master’s research. I submitted my thesis in December 2026.
 
 [Website](https://manu-research.github.io/) · [CV](https://manu-research.github.io/Manu-CV.pdf) · [ORCID](https://orcid.org/0009-0000-2256-1501) · [LinkedIn](https://www.linkedin.com/in/manuonrun) · [Email](mailto:manuonrun@gmail.com)
 
