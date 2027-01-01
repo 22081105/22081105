@@ -8,7 +8,7 @@ I was a research assistant in generative AI at Western Sydney University, where 
 
 ## Selected papers
 
-- [Does Mean Pooling Erase Text?](https://openreview.net/forum?id=zJD5hkamGW) — Accepted at ICLR 2027. I led the study of text recovery from averaged embeddings. [Explore the interactive proof](https://manu-research.github.io/mean-pooling/).
+- [Does Mean Pooling Erase Text?](https://openreview.net/forum?id=zJD5hkamGW) — **Manu** and Yi Guo. Accepted at ICLR 2027. I led the study of text recovery from averaged embeddings. [Explore the interactive proof](https://manu-research.github.io/mean-pooling/).
 - [Prompt-Induced Over-Generation as Denial-of-Service](https://arxiv.org/abs/2512.23779) — A 2025 preprint introducing a common benchmark for comparing generation behaviour across language models.
 - [SHIELD](https://arxiv.org/abs/2601.19174) — I contributed technical review and research coordination to this 2026 preprint on adaptive defences for language models.
 
